@@ -1,0 +1,10 @@
+#app {
+  font-family: sans-serif;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+}
+
+body {
+  background-color: rgb(68, 77, 87);
+}
