@@ -1,38 +1,9 @@
-# pokedex
+# luna-pokedex
 
-This template should help get you started developing with Vue 3 in Vite.
+This project was coded live at twitch.tv/lunasagi!
 
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+To use this project:
+- Look up a Pokemon by name or Pokedex number
+- The top drop down bar on the Pokedex mode will let you choose which game's Pokedex entry you would like to view
+- The drop down bar on the move list mode will let you choose which game's move list to look at. Be sure to have a game selected, or no moves will appear.
+- For Pokemon with multiple forms (ex: Deoxys, Aegislash), looking them up will display their "default" form. To look up a specific form, such as Deoxys's attack form, searching for "deoxys-attack", "deoxys attack", or "deoxys (attack)" will all work.
