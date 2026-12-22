@@ -237,7 +237,7 @@ async function displayMoveModal(moveURL) {
                     <input v-model="moveFilter" type="checkbox" id="machine" value="machine" @click="console.log(moveFilter)">
                     <label for="tutor">Tutor moves</label>
                     <input v-model="moveFilter" type="checkbox" id="tutor" value="tutor" @click="console.log(moveFilter)">
-                    <input type="submit">
+                    <input type="submit" value="Search">
                 </form>
                 <table id="move-list">
                     <thead>

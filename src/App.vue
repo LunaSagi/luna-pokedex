@@ -98,7 +98,7 @@ function getPokedexEntryGames() {
   <form id="searchbox" @submit.prevent="getPokemon">
     <label for="pokemon-name">Pokemon Name/Pokedex Number</label>
     <input v-model="pokemonName" id="pokemon-name" type="text"/>
-    <input type="submit">
+    <input type="submit" value="Search">
   </form>
 </template>
 
